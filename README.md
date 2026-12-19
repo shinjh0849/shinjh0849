@@ -1,7 +1,7 @@
 - 👋 Hi, I’m Jiho Shin.
 - 👀 I’m interested in Software Engineering, specifically AI4SE + SE4AI = AI4AI!
 - 🌱 I’m currently learning Agentic Software Engineering.
-- 📫 I'm a Postdoctoral Research Assistant at York University
+- 📫 I'm a Software Engineering Researcher, Ph.D. from York University
 - organizational email: shinjiho@yorku.ca
 
 <!---
